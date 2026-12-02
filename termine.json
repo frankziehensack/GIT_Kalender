@@ -1,0 +1,75 @@
+{
+  "app": "terminkalender",
+  "version": 2,
+  "persons": [
+    {
+      "id": "p-felix",
+      "name": "Felix",
+      "color": "#2563eb",
+      "updatedAt": 1794787200000
+    },
+    {
+      "id": "p-fabian",
+      "name": "Fabian",
+      "color": "#e8590c",
+      "updatedAt": 1794787200000
+    },
+    {
+      "id": "p-person3",
+      "name": "Person 3",
+      "color": "#2f9e44",
+      "updatedAt": 1794787200000
+    }
+  ],
+  "events": [
+    {
+      "id": "e-teammeeting",
+      "title": "Teammeeting",
+      "date": "2026-11-16",
+      "start": "09:00",
+      "end": "10:00",
+      "persons": [
+        "p-felix",
+        "p-fabian"
+      ],
+      "note": "",
+      "updatedAt": 1794787200000
+    },
+    {
+      "id": "e-buergeramt",
+      "title": "Bürgeramt",
+      "date": "2026-11-18",
+      "start": "13:00",
+      "end": "14:00",
+      "persons": [
+        "p-fabian"
+      ],
+      "note": "",
+      "updatedAt": 1794787200000
+    },
+    {
+      "id": "e-lernen",
+      "title": "Lernen",
+      "date": "2026-11-18",
+      "start": "13:30",
+      "end": "17:00",
+      "persons": [
+        "p-felix"
+      ],
+      "note": "",
+      "updatedAt": 1794787200000
+    },
+    {
+      "id": "mx6iqtqcguw47rwh",
+      "title": "Juhu",
+      "date": "2026-12-03",
+      "start": "08:00",
+      "end": "10:15",
+      "persons": [
+        "p-fabian"
+      ],
+      "note": "",
+      "updatedAt": 1796239708932
+    }
+  ]
+}
